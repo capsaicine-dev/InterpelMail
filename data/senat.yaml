@@ -14,6 +14,21 @@ members:
     last_name: Sido
     organes: []
     ref: 01058X
+  02042T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Bouches-du-Rh\xF4ne"
+    departement_num: '13'
+    email: r.muselier@senat.fr
+    first_name: Renaud
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
+    last_name: Muselier
+    organes: []
+    ref: 02042T
   04008A:
     circonscription_code: ''
     circonscription_name: ''
@@ -59,37 +74,6 @@ members:
     last_name: Cambon
     organes: []
     ref: 04042C
-  04045F:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Haut-Rhin
-    departement_num: '68'
-    email: p.schillinger@senat.fr
-    first_name: Patricia
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Schillinger
-    organes: []
-    ref: 04045F
-  04047H:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Rh\xF4ne"
-    departement_num: '69'
-    email: fn.buffet@senat.fr
-    first_name: "Fran\xE7ois-No\xEBl"
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Buffet
-    organes: []
-    ref: 04047H
   04070G:
     circonscription_code: ''
     circonscription_name: ''
@@ -101,40 +85,10 @@ members:
     email: c.morin-desailly@senat.fr
     first_name: Catherine
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Morin-Desailly
     organes: []
     ref: 04070G
-  04092N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Vaucluse
-    departement_num: '84'
-    email: a.milon@senat.fr
-    first_name: Alain
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Milon
-    organes: []
-    ref: 04092N
-  05012A:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Cher
-    departement_num: '18'
-    email: r.pointereau@senat.fr
-    first_name: "R\xE9my"
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Pointereau
-    organes: []
-    ref: 05012A
   07004J:
     circonscription_code: ''
     circonscription_name: ''
@@ -146,7 +100,7 @@ members:
     email: n.goulet@senat.fr
     first_name: Nathalie
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Goulet
     organes: []
     ref: 07004J
@@ -191,7 +145,7 @@ members:
     email: h.maurey@senat.fr
     first_name: "Herv\xE9"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Maurey
     organes: []
     ref: 08009T
@@ -233,103 +187,13 @@ members:
     country: France
     departement_name: Creuse
     departement_num: '23'
-    email: jjlozach@jjlozach.fr
+    email: jj.lozach@senat.fr
     first_name: Jean-Jacques
     group_abv: SOC
     group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
     last_name: Lozach
     organes: []
     ref: 08012N
-  08015R:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Charente-Maritime
-    departement_num: '17'
-    email: cab.daniel.laurent@orange.fr
-    first_name: Daniel
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Laurent
-    organes: []
-    ref: 08015R
-  08018U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Fran\xE7ais \xE9tablis hors de France (S\xE9rie 2)"
-    departement_num: '997'
-    email: c.frassa@senat.fr
-    first_name: "Christophe-Andr\xE9"
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Frassa
-    organes: []
-    ref: 08018U
-  08028W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Haute-Garonne
-    departement_num: '31'
-    email: a.chatillon@senat.fr
-    first_name: Alain
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Chatillon
-    organes: []
-    ref: 08028W
-  08034U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Ille-et-Vilaine
-    departement_num: '35'
-    email: d.de-legge@senat.fr
-    first_name: Dominique
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: de Legge
-    organes: []
-    ref: 08034U
-  08045X:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Finist\xE8re"
-    departement_num: '29'
-    email: jl.fichet@senat.fr
-    first_name: Jean-Luc
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Fichet
-    organes: []
-    ref: 08045X
-  08047A:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Finist\xE8re"
-    departement_num: '29'
-    email: p.paul@senat.fr
-    first_name: Philippe
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Paul
-    organes: []
-    ref: 08047A
   08056B:
     circonscription_code: ''
     circonscription_name: ''
@@ -340,8 +204,8 @@ members:
     departement_num: '01'
     email: s.goy-chavent@senat.fr
     first_name: Sylvie
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
     last_name: Goy-Chavent
     organes: []
     ref: 08056B
@@ -360,22 +224,6 @@ members:
     last_name: Bonnefoy
     organes: []
     ref: 08060W
-  08061X:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "C\xF4te-d'Or"
-    departement_num: '21'
-    email: f.patriat@senat.fr
-    first_name: "Fran\xE7ois"
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Patriat
-    organes: []
-    ref: 08061X
   08069G:
     circonscription_code: ''
     circonscription_name: ''
@@ -391,22 +239,21 @@ members:
     last_name: Houpert
     organes: []
     ref: 08069G
-  08073C:
+  08070Y:
     circonscription_code: ''
     circonscription_name: ''
     circonscription_num: ''
     civ: M.
     country: France
-    departement_name: Guyane
-    departement_num: '973'
-    email: g.patient@senat.fr
-    first_name: Georges
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Patient
+    departement_name: "C\xF4te-d'Or"
+    departement_num: '21'
+    email: f.rebsamen@senat.fr
+    first_name: "Fran\xE7ois"
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Rebsamen
     organes: []
-    ref: 08073C
+    ref: 08070Y
   11027H:
     circonscription_code: ''
     circonscription_name: ''
@@ -422,21 +269,6 @@ members:
     last_name: Conway-Mouret
     organes: []
     ref: 11027H
-  11043H:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Is\xE8re"
-    departement_num: '38'
-    email: m.savin@senat.fr
-    first_name: Michel
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Savin
-    organes: []
-    ref: 11043H
   11045K:
     circonscription_code: ''
     circonscription_name: ''
@@ -478,7 +310,7 @@ members:
     email: v.capo-canellas@senat.fr
     first_name: Vincent
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Capo-Canellas
     organes: []
     ref: 11053K
@@ -523,7 +355,7 @@ members:
     email: v.delahaye@senat.fr
     first_name: Vincent
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Delahaye
     organes: []
     ref: 11070L
@@ -569,7 +401,7 @@ members:
     email: h.marseille@senat.fr
     first_name: "Herv\xE9"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Marseille
     organes: []
     ref: 11085T
@@ -614,7 +446,7 @@ members:
     email: e.courtial@senat.fr
     first_name: "\xC9douard"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Courtial
     organes: []
     ref: 11115U
@@ -648,21 +480,6 @@ members:
     last_name: Carlotti
     organes: []
     ref: 12028B
-  14001X:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Seine-Maritime
-    departement_num: '76'
-    email: d.marie@senat.fr
-    first_name: Didier
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Marie
-    organes: []
-    ref: 14001X
   14021P:
     circonscription_code: ''
     circonscription_name: ''
@@ -678,21 +495,6 @@ members:
     last_name: Kanner
     organes: []
     ref: 14021P
-  14026U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Aisne
-    departement_num: '02'
-    email: p.gruny@senat.fr
-    first_name: Pascale
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Gruny
-    organes: []
-    ref: 14026U
   14030Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -704,25 +506,10 @@ members:
     email: a.billon@senat.fr
     first_name: Annick
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Billon
     organes: []
     ref: 14030Q
-  14031R:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Vend\xE9e"
-    departement_num: '85'
-    email: d.mandelli@senat.fr
-    first_name: Didier
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Mandelli
-    organes: []
-    ref: 14031R
   14033T:
     circonscription_code: ''
     circonscription_name: ''
@@ -754,21 +541,6 @@ members:
     last_name: Lemoyne
     organes: []
     ref: 14037X
-  14038Y:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Ain
-    departement_num: '01'
-    email: p.chaize@senat.fr
-    first_name: Patrick
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Chaize
-    organes: []
-    ref: 14038Y
   14042U:
     circonscription_code: ''
     circonscription_name: ''
@@ -780,7 +552,7 @@ members:
     email: e.doineau@senat.fr
     first_name: "\xC9lisabeth"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Doineau
     organes: []
     ref: 14042U
@@ -799,37 +571,6 @@ members:
     last_name: Canayer
     organes: []
     ref: 14053L
-  14055N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Bouches-du-Rh\xF4ne"
-    departement_num: '13'
-    email: s.ravier@senat.fr
-    first_name: "St\xE9phane"
-    group_abv: NI
-    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
-      \ d'aucun groupe"
-    last_name: Ravier
-    organes: []
-    ref: 14055N
-  14059S:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Gard
-    departement_num: '30'
-    email: v.lopez@senat.fr
-    first_name: Vivette
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Lopez
-    organes: []
-    ref: 14059S
   14069U:
     circonscription_code: ''
     circonscription_name: ''
@@ -860,21 +601,6 @@ members:
     last_name: Mouiller
     organes: []
     ref: 14071N
-  14073Q:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Bas-Rhin
-    departement_num: '67'
-    email: c.kern@senat.fr
-    first_name: Claude
-    group_abv: UC
-    group_name: Groupe Union Centriste
-    last_name: Kern
-    organes: []
-    ref: 14073Q
   14083S:
     circonscription_code: ''
     circonscription_name: ''
@@ -886,25 +612,10 @@ members:
     email: m.canevet@senat.fr
     first_name: Michel
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "Can\xE9vet"
     organes: []
     ref: 14083S
-  14097Y:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Aude
-    departement_num: '11'
-    email: g.jourda@senat.fr
-    first_name: "Gis\xE8le"
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Jourda
-    organes: []
-    ref: 14097Y
   14107H:
     circonscription_code: ''
     circonscription_name: ''
@@ -920,21 +631,6 @@ members:
     last_name: Roux
     organes: []
     ref: 14107H
-  14109K:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: "Dr\xF4me"
-    departement_num: '26'
-    email: mp.monier@senat.fr
-    first_name: Marie-Pierre
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Monier
-    organes: []
-    ref: 14109K
   14111D:
     circonscription_code: ''
     circonscription_name: ''
@@ -945,26 +641,11 @@ members:
     departement_num: '12'
     email: a.marc@senat.fr
     first_name: Alain
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Marc
     organes: []
     ref: 14111D
-  14121F:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Creuse
-    departement_num: '23'
-    email: e.jeansannetas@senat.fr
-    first_name: "\xC9ric"
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Jeansannetas
-    organes: []
-    ref: 14121F
   14123H:
     circonscription_code: ''
     circonscription_name: ''
@@ -980,7 +661,7 @@ members:
     last_name: Grosperrin
     organes: []
     ref: 14123H
-  14133K:
+  14137P:
     circonscription_code: ''
     circonscription_name: ''
     circonscription_num: ''
@@ -988,13 +669,13 @@ members:
     country: France
     departement_name: Calvados
     departement_num: '14'
-    email: p.allizard@senat.fr
-    first_name: Pascal
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Allizard
+    email: f.aubey@senat.fr
+    first_name: "Fran\xE7ois"
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
+    last_name: Aubey
     organes: []
-    ref: 14133K
+    ref: 14137P
   14147R:
     circonscription_code: ''
     circonscription_name: ''
@@ -1010,21 +691,6 @@ members:
     last_name: Mercier
     organes: []
     ref: 14147R
-  14169X:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Sarthe
-    departement_num: '72'
-    email: lj.de-nicolay@senat.fr
-    first_name: Louis-Jean
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: "de Nicola\xFF"
-    organes: []
-    ref: 14169X
   14173T:
     circonscription_code: ''
     circonscription_name: ''
@@ -1051,7 +717,7 @@ members:
     email: l.herve@senat.fr
     first_name: "Lo\xEFc"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "Herv\xE9"
     organes: []
     ref: 14179A
@@ -1081,7 +747,7 @@ members:
     email: jm.arnaud@senat.fr
     first_name: Jean-Michel
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Arnaud
     organes: []
     ref: 14189C
@@ -1115,21 +781,6 @@ members:
     last_name: Perrin
     organes: []
     ref: 14193X
-  14195A:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Corr\xE8ze"
-    departement_num: '19'
-    email: d.chasseing@senat.fr
-    first_name: Daniel
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
-    last_name: Chasseing
-    organes: []
-    ref: 14195A
   14205J:
     circonscription_code: ''
     circonscription_name: ''
@@ -1141,40 +792,10 @@ members:
     email: ac.loisier@senat.fr
     first_name: Anne-Catherine
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Loisier
     organes: []
     ref: 14205J
-  14207L:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "H\xE9rault"
-    departement_num: '34'
-    email: h.cabanel@senat.fr
-    first_name: Henri
-    group_abv: RDSE
-    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
-    last_name: Cabanel
-    organes: []
-    ref: 14207L
-  14211G:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "H\xE9rault"
-    departement_num: '34'
-    email: jp.grand@senat.fr
-    first_name: Jean-Pierre
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
-    last_name: Grand
-    organes: []
-    ref: 14211G
   14213J:
     circonscription_code: ''
     circonscription_name: ''
@@ -1205,21 +826,6 @@ members:
     last_name: Di Folco
     organes: []
     ref: 14215L
-  14217N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Eure-et-Loir
-    departement_num: '28'
-    email: c.deseyne@senat.fr
-    first_name: Chantal
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Deseyne
-    organes: []
-    ref: 14217N
   14219Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -1231,7 +837,7 @@ members:
     email: jf.longeot@senat.fr
     first_name: "Jean-Fran\xE7ois"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Longeot
     organes: []
     ref: 14219Q
@@ -1245,8 +851,8 @@ members:
     departement_num: '31'
     email: p.medevielle@senat.fr
     first_name: Pierre
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "M\xE9devielle"
     organes: []
     ref: 14221J
@@ -1265,21 +871,6 @@ members:
     last_name: Micouleau
     organes: []
     ref: 14223L
-  14225N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Haute-Garonne
-    departement_num: '31'
-    email: c.raynal@senat.fr
-    first_name: Claude
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Raynal
-    organes: []
-    ref: 14225N
   14229S:
     circonscription_code: ''
     circonscription_name: ''
@@ -1305,42 +896,11 @@ members:
     departement_num: '74'
     email: c.pellevat@senat.fr
     first_name: Cyril
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Pellevat
     organes: []
     ref: 14237S
-  14241N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: "Bouches-du-Rh\xF4ne"
-    departement_num: '13'
-    email: m.jouve@senat.fr
-    first_name: Mireille
-    group_abv: RDSE
-    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
-    last_name: Jouve
-    organes: []
-    ref: 14241N
-  14249W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Eure
-    departement_num: '27'
-    email: n.duranton@senat.fr
-    first_name: Nicole
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Duranton
-    organes: []
-    ref: 14249W
   14251Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -1356,21 +916,6 @@ members:
     last_name: Malhuret
     organes: []
     ref: 14251Q
-  14253S:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Corr\xE8ze"
-    departement_num: '19'
-    email: c.nougein@senat.fr
-    first_name: Claude
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Nougein
-    organes: []
-    ref: 14253S
   14255U:
     circonscription_code: ''
     circonscription_name: ''
@@ -1382,25 +927,10 @@ members:
     email: o.cadic@senat.fr
     first_name: Olivier
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Cadic
     organes: []
     ref: 14255U
-  14257W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Gers
-    departement_num: '32'
-    email: f.montauge@senat.fr
-    first_name: Franck
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: "Montaug\xE9"
-    organes: []
-    ref: 14257W
   14259Y:
     circonscription_code: ''
     circonscription_name: ''
@@ -1427,7 +957,7 @@ members:
     email: o.cigolotti@senat.fr
     first_name: Olivier
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Cigolotti
     organes: []
     ref: 14267Y
@@ -1442,7 +972,7 @@ members:
     email: l.tetuanui@senat.fr
     first_name: Lana
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Tetuanui
     organes: []
     ref: 14275Y
@@ -1472,7 +1002,7 @@ members:
     email: b.delcros@senat.fr
     first_name: Bernard
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Delcros
     organes: []
     ref: 14327T
@@ -1506,21 +1036,6 @@ members:
     last_name: Rapin
     organes: []
     ref: 14331P
-  14355X:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Indre
-    departement_num: '36'
-    email: f.gerbaud@senat.fr
-    first_name: "Fr\xE9d\xE9rique"
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Gerbaud
-    organes: []
-    ref: 14355X
   14357A:
     circonscription_code: ''
     circonscription_name: ''
@@ -1547,10 +1062,25 @@ members:
     email: f.dhersin@senat.fr
     first_name: Franck
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Dhersin
     organes: []
     ref: 15197G
+  15689X:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Polyn\xE9sie fran\xE7aise"
+    departement_num: '987'
+    email: e.fritch@senat.fr
+    first_name: "\xC9douard"
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Fritch
+    organes: []
+    ref: 15689X
   17023S:
     circonscription_code: ''
     circonscription_name: ''
@@ -1562,7 +1092,7 @@ members:
     email: p.folliot@senat.fr
     first_name: Philippe
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Folliot
     organes: []
     ref: 17023S
@@ -1577,11 +1107,26 @@ members:
     email: s.demilly@senat.fr
     first_name: "St\xE9phane"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Demilly
     organes: []
     ref: 17229F
-  17367Q:
+  17305A:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Sarthe
+    departement_num: '72'
+    email: d.le-mener@senat.fr
+    first_name: Dominique
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: "Le M\xE8ner"
+    organes: []
+    ref: 17305A
+  17331C:
     circonscription_code: ''
     circonscription_name: ''
     circonscription_num: ''
@@ -1589,13 +1134,13 @@ members:
     country: France
     departement_name: "Rh\xF4ne"
     departement_num: '69'
-    email: e.blanc@senat.fr
-    first_name: "\xC9tienne"
+    email: c.guilloteau@senat.fr
+    first_name: Christophe
     group_abv: UMP
     group_name: "Groupe Les R\xE9publicains"
-    last_name: Blanc
+    last_name: Guilloteau
     organes: []
-    ref: 17367Q
+    ref: 17331C
   17737W:
     circonscription_code: ''
     circonscription_name: ''
@@ -1626,21 +1171,6 @@ members:
     last_name: Lubin
     organes: []
     ref: 17779H
-  17965H:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Haute-Garonne
-    departement_num: '31'
-    email: e.poumirol@senat.fr
-    first_name: "\xC9milienne"
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Poumirol
-    organes: []
-    ref: 17965H
   18045D:
     circonscription_code: ''
     circonscription_name: ''
@@ -1652,7 +1182,7 @@ members:
     email: b.bourguignon@senat.fr
     first_name: Brigitte
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Bourguignon
     organes: []
     ref: 18045D
@@ -1671,6 +1201,21 @@ members:
     last_name: Chevrollier
     organes: []
     ref: 18083K
+  18153G:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Saint-Martin
+    departement_num: '978'
+    email: d.gibbs@senat.fr
+    first_name: Daniel
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Gibbs
+    organes: []
+    ref: 18153G
   18193Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -1716,6 +1261,22 @@ members:
     last_name: Narassiguin
     organes: []
     ref: 18231D
+  18233F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Dr\xF4me"
+    departement_num: '26'
+    email: n.nieson@senat.fr
+    first_name: Nathalie
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Nieson
+    organes: []
+    ref: 18233F
   18395Y:
     circonscription_code: ''
     circonscription_name: ''
@@ -1731,22 +1292,36 @@ members:
     last_name: Daniel
     organes: []
     ref: 18395Y
-  19057M:
+  18503J:
     circonscription_code: ''
     circonscription_name: ''
     circonscription_num: ''
     civ: Mme
     country: France
-    departement_name: "Fran\xE7ais \xE9tablis hors de France (S\xE9rie 2)"
-    departement_num: '997'
-    email: s.cazebonne@senat.fr
-    first_name: Samantha
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Cazebonne
+    departement_name: Aube
+    departement_num: '10'
+    email: v.bazin-malgras@senat.fr
+    first_name: "Val\xE9rie"
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Bazin-Malgras
     organes: []
-    ref: 19057M
+    ref: 18503J
+  18543S:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Cher
+    departement_num: '18'
+    email: l.kervran@senat.fr
+    first_name: "Lo\xEFc"
+    group_abv: RTLI
+    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    last_name: Kervran
+    organes: []
+    ref: 18543S
   19111A:
     circonscription_code: ''
     circonscription_name: ''
@@ -1758,25 +1333,10 @@ members:
     email: i.florennes@senat.fr
     first_name: Isabelle
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Florennes
     organes: []
     ref: 19111A
-  19251M:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Rh\xF4ne"
-    departement_num: '69'
-    email: null
-    first_name: Gilbert-Luc
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Devinaz
-    organes: []
-    ref: 19251M
   19295A:
     circonscription_code: ''
     circonscription_name: ''
@@ -1802,9 +1362,8 @@ members:
     departement_num: '971'
     email: d.theophile@senat.fr
     first_name: Dominique
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
     last_name: "Th\xE9ophile"
     organes: []
     ref: 19301E
@@ -1834,7 +1393,7 @@ members:
     email: jm.mizzon@senat.fr
     first_name: Jean-Marie
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Mizzon
     organes: []
     ref: 19335Q
@@ -1985,7 +1544,7 @@ members:
     email: s.vermeillet@senat.fr
     first_name: Sylvie
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Vermeillet
     organes: []
     ref: 19479G
@@ -2090,7 +1649,7 @@ members:
     email: f.menonville@senat.fr
     first_name: Franck
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Menonville
     organes: []
     ref: 19563B
@@ -2120,7 +1679,7 @@ members:
     email: o.henno@senat.fr
     first_name: Olivier
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Henno
     organes: []
     ref: 19569H
@@ -2164,8 +1723,8 @@ members:
     departement_num: '59'
     email: d.wattebled@senat.fr
     first_name: Dany
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
     last_name: Wattebled
     organes: []
     ref: 19585H
@@ -2211,7 +1770,7 @@ members:
     email: l.lafon@senat.fr
     first_name: Laurent
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Lafon
     organes: []
     ref: 19611R
@@ -2226,7 +1785,7 @@ members:
     email: d.saint-pe@senat.fr
     first_name: Denise
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "Saint-P\xE9"
     organes: []
     ref: 19619A
@@ -2405,8 +1964,8 @@ members:
     departement_num: '75'
     email: b.jomier@senat.fr
     first_name: Bernard
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    group_abv: GEST
+    group_name: "Groupe \xC9cologiste - Solidarit\xE9 et Territoires"
     last_name: Jomier
     organes: []
     ref: 19683J
@@ -2421,7 +1980,7 @@ members:
     email: c.herzog@senat.fr
     first_name: Christine
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Herzog
     organes: []
     ref: 19685L
@@ -2451,7 +2010,7 @@ members:
     email: j.guidez@senat.fr
     first_name: Jocelyne
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Guidez
     organes: []
     ref: 19691J
@@ -2512,7 +2071,7 @@ members:
     email: m.laugier@senat.fr
     first_name: Michel
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Laugier
     organes: []
     ref: 19699S
@@ -2602,7 +2161,7 @@ members:
     email: n.sollogoub@senat.fr
     first_name: Nadia
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Sollogoub
     organes: []
     ref: 19713W
@@ -2621,66 +2180,6 @@ members:
     last_name: Delattre
     organes: []
     ref: 19719D
-  19721W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Gironde
-    departement_num: '33'
-    email: a.cazabonne@senat.fr
-    first_name: Alain
-    group_abv: UC
-    group_name: Groupe Union Centriste
-    last_name: Cazabonne
-    organes: []
-    ref: 19721W
-  19723Y:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Gironde
-    departement_num: '33'
-    email: f.lassarade@senat.fr
-    first_name: Florence
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Lassarade
-    organes: []
-    ref: 19723Y
-  19725B:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Gironde
-    departement_num: '33'
-    email: l.harribey@senat.fr
-    first_name: Laurence
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Harribey
-    organes: []
-    ref: 19725B
-  19729F:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Alpes-Maritimes
-    departement_num: '06'
-    email: h.leroy@senat.fr
-    first_name: Henri
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Leroy
-    organes: []
-    ref: 19729F
   19735D:
     circonscription_code: ''
     circonscription_name: ''
@@ -2692,25 +2191,10 @@ members:
     email: s.delaprovote@senat.fr
     first_name: Sonia
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "de La Prov\xF4t\xE9"
     organes: []
     ref: 19735D
-  19745F:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Aube
-    departement_num: '10'
-    email: null
-    first_name: "\xC9velyne"
-    group_abv: UC
-    group_name: Groupe Union Centriste
-    last_name: Perrot
-    organes: []
-    ref: 19745F
   19749K:
     circonscription_code: ''
     circonscription_name: ''
@@ -2722,7 +2206,7 @@ members:
     email: d.verien@senat.fr
     first_name: Dominique
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "V\xE9rien"
     organes: []
     ref: 19749K
@@ -2771,37 +2255,6 @@ members:
     last_name: "No\xEBl"
     organes: []
     ref: 19768N
-  19782L:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Dr\xF4me"
-    departement_num: '26'
-    email: b.buis@senat.fr
-    first_name: Bernard
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Buis
-    organes: []
-    ref: 19782L
-  19798U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Cher
-    departement_num: '18'
-    email: mp.richer@senat.fr
-    first_name: Marie-Pierre
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Richer
-    organes: []
-    ref: 19798U
   19820Y:
     circonscription_code: ''
     circonscription_name: ''
@@ -2828,7 +2281,7 @@ members:
     email: p.martin@senat.fr
     first_name: Pascal
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Martin
     organes: []
     ref: 19826F
@@ -2847,6 +2300,21 @@ members:
     last_name: Pantel
     organes: []
     ref: 19866P
+  19916G:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Seine-Maritime
+    departement_num: '76'
+    email: b.coriton@senat.fr
+    first_name: Bastien
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Coriton
+    organes: []
+    ref: 19916G
   19954N:
     circonscription_code: ''
     circonscription_name: ''
@@ -2862,22 +2330,6 @@ members:
     last_name: Belrhiti
     organes: []
     ref: 19954N
-  20016T:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Iles Wallis et Futuna
-    departement_num: '986'
-    email: m.kulimoetoke@senat.fr
-    first_name: Mikaele
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Kulimoetoke
-    organes: []
-    ref: 20016T
   20018V:
     circonscription_code: ''
     circonscription_name: ''
@@ -2888,8 +2340,8 @@ members:
     departement_num: 09
     email: jj.michau@senat.fr
     first_name: Jean-Jacques
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
     last_name: Michau
     organes: []
     ref: 20018V
@@ -3024,25 +2476,10 @@ members:
     email: pt.parigi@senat.fr
     first_name: Paul Toussaint
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Parigi
     organes: []
     ref: 20036X
-  20038A:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Deux-S\xE8vres"
-    departement_num: '79'
-    email: g.favreau@senat.fr
-    first_name: Gilbert
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Favreau
-    organes: []
-    ref: 20038A
   20040T:
     circonscription_code: ''
     circonscription_name: ''
@@ -3054,7 +2491,7 @@ members:
     email: a.duffourg@senat.fr
     first_name: Alain
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Duffourg
     organes: []
     ref: 20040T
@@ -3069,7 +2506,7 @@ members:
     email: f.bonneau@senat.fr
     first_name: "Fran\xE7ois"
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Bonneau
     organes: []
     ref: 20042V
@@ -3114,7 +2551,7 @@ members:
     email: j.hingray@senat.fr
     first_name: Jean
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Hingray
     organes: []
     ref: 20048C
@@ -3144,7 +2581,7 @@ members:
     email: pa.levi@senat.fr
     first_name: Pierre-Antoine
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Levi
     organes: []
     ref: 20052X
@@ -3238,36 +2675,6 @@ members:
     last_name: Vallet
     organes: []
     ref: 20064C
-  20066E:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Doubs
-    departement_num: '25'
-    email: a.jacquemet@senat.fr
-    first_name: Annick
-    group_abv: UC
-    group_name: Groupe Union Centriste
-    last_name: Jacquemet
-    organes: []
-    ref: 20066E
-  20068G:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Eure-et-Loir
-    departement_num: '28'
-    email: d.gueret@senat.fr
-    first_name: Daniel
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Gueret
-    organes: []
-    ref: 20068G
   20070A:
     circonscription_code: ''
     circonscription_name: ''
@@ -3283,21 +2690,6 @@ members:
     last_name: Cozic
     organes: []
     ref: 20070A
-  20072C:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Var
-    departement_num: '83'
-    email: a.guiol@senat.fr
-    first_name: "Andr\xE9"
-    group_abv: RDSE
-    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
-    last_name: Guiol
-    organes: []
-    ref: 20072C
   20074E:
     circonscription_code: ''
     circonscription_name: ''
@@ -3313,36 +2705,6 @@ members:
     last_name: Dumont
     organes: []
     ref: 20074E
-  20076G:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Var
-    departement_num: '83'
-    email: j.bacci@senat.fr
-    first_name: Jean
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Bacci
-    organes: []
-    ref: 20076G
-  20078J:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Var
-    departement_num: '83'
-    email: m.bonnus@senat.fr
-    first_name: Michel
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Bonnus
-    organes: []
-    ref: 20078J
   20080C:
     circonscription_code: ''
     circonscription_name: ''
@@ -3373,21 +2735,6 @@ members:
     last_name: Redon-Sarrazy
     organes: []
     ref: 20082E
-  20084G:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Vaucluse
-    departement_num: '84'
-    email: l.stanzione@senat.fr
-    first_name: Lucien
-    group_abv: SOC
-    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
-    last_name: Stanzione
-    organes: []
-    ref: 20084G
   20086J:
     circonscription_code: ''
     circonscription_name: ''
@@ -3396,7 +2743,7 @@ members:
     country: France
     departement_name: Vaucluse
     departement_num: '84'
-    email: senateurjbblanc@gmail.com
+    email: jb.blanc@senat.fr
     first_name: Jean-Baptiste
     group_abv: UMP
     group_name: "Groupe Les R\xE9publicains"
@@ -3493,21 +2840,6 @@ members:
     last_name: Schalck
     organes: []
     ref: 20098N
-  20100N:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Bas-Rhin
-    departement_num: '67'
-    email: j.fernique@senat.fr
-    first_name: Jacques
-    group_abv: GEST
-    group_name: "Groupe \xC9cologiste - Solidarit\xE9 et Territoires"
-    last_name: Fernique
-    organes: []
-    ref: 20100N
   20102Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -3554,21 +2886,6 @@ members:
     last_name: Havet
     organes: []
     ref: 20106U
-  20108W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Bouches-du-Rh\xF4ne"
-    departement_num: '13'
-    email: s.le-rudulier@senat.fr
-    first_name: "St\xE9phane"
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Le Rudulier
-    organes: []
-    ref: 20108W
   20110Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -3614,21 +2931,6 @@ members:
     last_name: Bourgi
     organes: []
     ref: 20114U
-  20116W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "H\xE9rault"
-    departement_num: '34'
-    email: c.bilhac@senat.fr
-    first_name: Christian
-    group_abv: RDSE
-    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
-    last_name: Bilhac
-    organes: []
-    ref: 20116W
   20118Y:
     circonscription_code: ''
     circonscription_name: ''
@@ -3659,21 +2961,6 @@ members:
     last_name: Genet
     organes: []
     ref: 20120S
-  20122U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Aisne
-    departement_num: '02'
-    email: pj.verzelen@senat.fr
-    first_name: Pierre-Jean
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
-    last_name: Verzelen
-    organes: []
-    ref: 20122U
   20124W:
     circonscription_code: ''
     circonscription_name: ''
@@ -3715,25 +3002,10 @@ members:
     email: l.haye@senat.fr
     first_name: Ludovic
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Haye
     organes: []
     ref: 20128B
-  20130U:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: "Rh\xF4ne"
-    departement_num: '69'
-    email: r.poncet@senat.fr
-    first_name: Raymonde
-    group_abv: GEST
-    group_name: "Groupe \xC9cologiste - Solidarit\xE9 et Territoires"
-    last_name: Poncet Monge
-    organes: []
-    ref: 20130U
   20132W:
     circonscription_code: ''
     circonscription_name: ''
@@ -3779,98 +3051,6 @@ members:
     last_name: Borchio Fontimp
     organes: []
     ref: 20138D
-  20140W:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Alpes-Maritimes
-    departement_num: '06'
-    email: p.demas@senat.fr
-    first_name: Patricia
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Demas
-    organes: []
-    ref: 20140W
-  20142Y:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Gironde
-    departement_num: '33'
-    email: m.de-marco@senat.fr
-    first_name: Monique
-    group_abv: GEST
-    group_name: "Groupe \xC9cologiste - Solidarit\xE9 et Territoires"
-    last_name: de Marco
-    organes: []
-    ref: 20142Y
-  20144B:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: Seine-Maritime
-    departement_num: '76'
-    email: p.chauvet@senat.fr
-    first_name: Patrick
-    group_abv: UC
-    group_name: Groupe Union Centriste
-    last_name: Chauvet
-    organes: []
-    ref: 20144B
-  20146D:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Guyane
-    departement_num: '973'
-    email: ml.phinera-horth@senat.fr
-    first_name: Marie-Laure
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Phinera-Horth
-    organes: []
-    ref: 20146D
-  20148F:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: Mme
-    country: France
-    departement_name: Saint-Martin
-    departement_num: '978'
-    email: a.petrus@senat.fr
-    first_name: Annick
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Petrus
-    organes: []
-    ref: 20148F
-  20150Y:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Polyn\xE9sie fran\xE7aise"
-    departement_num: '987'
-    email: t.rohfritsch@senat.fr
-    first_name: Teva
-    group_abv: LREM
-    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
-      pendants"
-    last_name: Rohfritsch
-    organes: []
-    ref: 20150Y
   20172F:
     circonscription_code: ''
     circonscription_name: ''
@@ -3912,7 +3092,7 @@ members:
     email: b.devesa@senat.fr
     first_name: Brigitte
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: "Dev\xE9sa"
     organes: []
     ref: 20248J
@@ -3972,10 +3152,71 @@ members:
     email: a.gacquerre@senat.fr
     first_name: Amel
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Gacquerre
     organes: []
     ref: 20286Q
+  20390P:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Gironde
+    departement_num: '33'
+    email: e.diaz@senat.fr
+    first_name: Edwige
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Diaz
+    organes: []
+    ref: 20390P
+  20684B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Rh\xF4ne"
+    departement_num: '69'
+    email: g.amard@senat.fr
+    first_name: Gabriel
+    group_abv: NI
+    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
+      \ d'aucun groupe"
+    last_name: Amard
+    organes: []
+    ref: 20684B
+  20718T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Charente-Maritime
+    departement_num: '17'
+    email: c.plassard@senat.fr
+    first_name: Christophe
+    group_abv: RTLI
+    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    last_name: Plassard
+    organes: []
+    ref: 20718T
+  20874F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Var
+    departement_num: '83'
+    email: f.giletti@senat.fr
+    first_name: Frank
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Giletti
+    organes: []
+    ref: 20874F
   21029D:
     circonscription_code: ''
     circonscription_name: ''
@@ -3986,8 +3227,8 @@ members:
     departement_num: '988'
     email: g.naturel@senat.fr
     first_name: Georges
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Naturel
     organes: []
     ref: 21029D
@@ -4123,7 +3364,7 @@ members:
     email: o.richard@senat.fr
     first_name: Olivia
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Richard
     organes: []
     ref: 21038E
@@ -4183,7 +3424,7 @@ members:
     email: j.antoine@senat.fr
     first_name: Jocelyne
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Antoine
     organes: []
     ref: 21042A
@@ -4198,7 +3439,7 @@ members:
     email: null
     first_name: Olivier
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Bitz
     organes: []
     ref: 21043B
@@ -4303,7 +3544,7 @@ members:
     email: y.bleunven@senat.fr
     first_name: Yves
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Bleunven
     organes: []
     ref: 21050A
@@ -4332,8 +3573,8 @@ members:
     departement_num: '41'
     email: jl.brault@senat.fr
     first_name: Jean-Luc
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Brault
     organes: []
     ref: 21052C
@@ -4348,7 +3589,7 @@ members:
     email: b.pillefer@senat.fr
     first_name: Bernard
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Pillefer
     organes: []
     ref: 21053D
@@ -4513,7 +3754,7 @@ members:
     email: as.romagny@senat.fr
     first_name: Anne-Sophie
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Romagny
     organes: []
     ref: 21064G
@@ -4587,9 +3828,8 @@ members:
     departement_num: '62'
     email: c.szczurek@senat.fr
     first_name: Christopher
-    group_abv: NI
-    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
-      \ d'aucun groupe"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
     last_name: Szczurek
     organes: []
     ref: 21069M
@@ -4603,8 +3843,9 @@ members:
     departement_num: '42'
     email: pj.rochette@senat.fr
     first_name: Pierre Jean
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: NI
+    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
+      \ d'aucun groupe"
     last_name: Rochette
     organes: []
     ref: 21070E
@@ -4663,9 +3904,8 @@ members:
     departement_num: '77'
     email: a.durox@senat.fr
     first_name: Aymeric
-    group_abv: NI
-    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
-      \ d'aucun groupe"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
     last_name: Durox
     organes: []
     ref: 21074J
@@ -4694,8 +3934,8 @@ members:
     departement_num: '77'
     email: l.vogel@senat.fr
     first_name: Louis
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Vogel
     organes: []
     ref: 21076L
@@ -4800,7 +4040,7 @@ members:
     email: g.cambier@senat.fr
     first_name: Guislain
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Cambier
     organes: []
     ref: 21083K
@@ -4829,9 +4069,8 @@ members:
     departement_num: '59'
     email: null
     first_name: Joshua
-    group_abv: NI
-    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
-      \ d'aucun groupe"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
     last_name: Hochart
     organes: []
     ref: 21085M
@@ -4846,7 +4085,7 @@ members:
     email: d.fargeot@senat.fr
     first_name: Daniel
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Fargeot
     organes: []
     ref: 21086N
@@ -4860,8 +4099,8 @@ members:
     departement_num: '59'
     email: mc.lermytte@senat.fr
     first_name: Marie-Claude
-    group_abv: RTLI
-    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
     last_name: Lermytte
     organes: []
     ref: 21087P
@@ -5032,6 +4271,36 @@ members:
     last_name: Bellamy
     organes: []
     ref: 21125C
+  21217F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Gard
+    departement_num: '30'
+    email: s.josserand@senat.fr
+    first_name: Sylvie
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Josserand
+    organes: []
+    ref: 21217F
+  21223D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "H\xE9rault"
+    departement_num: '34'
+    email: m.bouquin@senat.fr
+    first_name: Manon
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Bouquin
+    organes: []
+    ref: 21223D
   21404G:
     circonscription_code: ''
     circonscription_name: ''
@@ -5058,7 +4327,7 @@ members:
     email: ml.housseau@senat.fr
     first_name: Marie-Lise
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Housseau
     organes: []
     ref: 21415K
@@ -5073,10 +4342,26 @@ members:
     email: as.patru@senat.fr
     first_name: Anne-Sophie
     group_abv: UC
-    group_name: Groupe Union Centriste
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
     last_name: Patru
     organes: []
     ref: 21421H
+  21436Q:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Fran\xE7ais \xE9tablis hors de France (S\xE9rie 2)"
+    departement_num: '997'
+    email: ma.rousselot@senat.fr
+    first_name: Marie-Ange
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Rousselot
+    organes: []
+    ref: 21436Q
   21460Q:
     circonscription_code: ''
     circonscription_name: ''
@@ -5092,6 +4377,21 @@ members:
     last_name: Basquin
     organes: []
     ref: 21460Q
+  21470S:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Alpes-Maritimes
+    departement_num: '06'
+    email: null
+    first_name: Jean-Marc
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Delia
+    organes: []
+    ref: 21470S
   21486B:
     circonscription_code: ''
     circonscription_name: ''
@@ -5182,7 +4482,612 @@ members:
     last_name: Boileau
     organes: []
     ref: 21584C
-  21592C:
+  21638Y:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Iles Wallis et Futuna
+    departement_num: '986'
+    email: l.tukumuli@senat.fr
+    first_name: Lafaele
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Tukumuli
+    organes: []
+    ref: 21638Y
+  21640S:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Corr\xE8ze"
+    departement_num: '19'
+    email: j.bounie@senat.fr
+    first_name: Julien
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Bounie
+    organes: []
+    ref: 21640S
+  21642U:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Corr\xE8ze"
+    departement_num: '19'
+    email: p.coste@senat.fr
+    first_name: Pascal
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Coste
+    organes: []
+    ref: 21642U
+  21644W:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Haute-Sa\xF4ne"
+    departement_num: '70'
+    email: d.doussot@senat.fr
+    first_name: Dimitri
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Doussot
+    organes: []
+    ref: 21644W
+  21646Y:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Aude
+    departement_num: '11'
+    email: c.faucon-mejean@senat.fr
+    first_name: Claudie
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Faucon Mejean
+    organes: []
+    ref: 21646Y
+  21648B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Creuse
+    departement_num: '23'
+    email: b.labar@senat.fr
+    first_name: Bertrand
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Labar
+    organes: []
+    ref: 21648B
+  21650U:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Cher
+    departement_num: '18'
+    email: s.rhimini@senat.fr
+    first_name: Samir
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Rhimini
+    organes: []
+    ref: 21650U
+  21652W:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Indre
+    departement_num: '36'
+    email: r.blanchet@senat.fr
+    first_name: "R\xE9gis"
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
+    last_name: Blanchet
+    organes: []
+    ref: 21652W
+  21654Y:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Gers
+    departement_num: '32'
+    email: c.rolando@senat.fr
+    first_name: Carole
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Rolando
+    organes: []
+    ref: 21654Y
+  21656B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Deux-S\xE8vres"
+    departement_num: '79'
+    email: mp.missioux@senat.fr
+    first_name: Marie-Pierre
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Missioux
+    organes: []
+    ref: 21656B
+  21658D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Eure-et-Loir
+    departement_num: '28'
+    email: v.quentin@senat.fr
+    first_name: Virginie
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Quentin
+    organes: []
+    ref: 21658D
+  21660W:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Eure-et-Loir
+    departement_num: '28'
+    email: a.robin@senat.fr
+    first_name: Alexis
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Robin
+    organes: []
+    ref: 21660W
+  21662Y:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Haut-Rhin
+    departement_num: '68'
+    email: b.huin@senat.fr
+    first_name: Benjamin
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Huin
+    organes: []
+    ref: 21662Y
+  21664B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Aisne
+    departement_num: '02'
+    email: n.fricoteaux@senat.fr
+    first_name: Nicolas
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Fricoteaux
+    organes: []
+    ref: 21664B
+  21666D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Aisne
+    departement_num: '02'
+    email: p.mougenot@senat.fr
+    first_name: Paul
+    group_abv: NI
+    group_name: "R\xE9union administrative des S\xE9nateurs ne figurant sur la liste\
+      \ d'aucun groupe"
+    last_name: Mougenot
+    organes: []
+    ref: 21666D
+  21668F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Bouches-du-Rh\xF4ne"
+    departement_num: '13'
+    email: mp.callet@senat.fr
+    first_name: Marie-Pierre
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Callet
+    organes: []
+    ref: 21668F
+  21670Y:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Bouches-du-Rh\xF4ne"
+    departement_num: '13'
+    email: f.bravi@senat.fr
+    first_name: Fabien
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Bravi
+    organes: []
+    ref: 21670Y
+  21672B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Fran\xE7ais \xE9tablis hors de France (S\xE9rie 2)"
+    departement_num: '997'
+    email: b.dupont@senat.fr
+    first_name: Bertrand
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Dupont
+    organes: []
+    ref: 21672B
+  21674D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Ain
+    departement_num: '01'
+    email: v.baude@senat.fr
+    first_name: "V\xE9ronique"
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Baude
+    organes: []
+    ref: 21674D
+  21676F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Vend\xE9e"
+    departement_num: '85'
+    email: m.de-rugy@senat.fr
+    first_name: Maxence
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: de Rugy
+    organes: []
+    ref: 21676F
+  21678H:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Bas-Rhin
+    departement_num: '67'
+    email: p.richardot@senat.fr
+    first_name: Pernelle
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Richardot
+    organes: []
+    ref: 21678H
+  21680B:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Bas-Rhin
+    departement_num: '67'
+    email: i.dollinger@senat.fr
+    first_name: Isabelle
+    group_abv: UC
+    group_name: "Groupe Union Centriste et Ind\xE9pendants"
+    last_name: Dollinger
+    organes: []
+    ref: 21680B
+  21682D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Eure
+    departement_num: '27'
+    email: f.duche@senat.fr
+    first_name: "Fr\xE9d\xE9ric"
+    group_abv: RTLI
+    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    last_name: "Duch\xE9"
+    organes: []
+    ref: 21682D
+  21684F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Ille-et-Vilaine
+    departement_num: '35'
+    email: n.belloir@senat.fr
+    first_name: Nicolas
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Belloir
+    organes: []
+    ref: 21684F
+  21686H:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Guyane
+    departement_num: '973'
+    email: r.alexandre@senat.fr
+    first_name: Rodolphe
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Alexandre
+    organes: []
+    ref: 21686H
+  21688K:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Finist\xE8re"
+    departement_num: '29'
+    email: p.leclerc@senat.fr
+    first_name: Patrick
+    group_abv: RTLI
+    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    last_name: Leclerc
+    organes: []
+    ref: 21688K
+  21690D:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Finist\xE8re"
+    departement_num: '29'
+    email: f.dadkhah@senat.fr
+    first_name: Forough
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Dadkhah
+    organes: []
+    ref: 21690D
+  21692F:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Seine-Maritime
+    departement_num: '76'
+    email: l.levasseur@senat.fr
+    first_name: "L\xE9on"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Levasseur
+    organes: []
+    ref: 21692F
+  21694H:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Dr\xF4me"
+    departement_num: '26'
+    email: f.brunet@senat.fr
+    first_name: Florent
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Brunet
+    organes: []
+    ref: 21694H
+  21696K:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Var
+    departement_num: '83'
+    email: c.simon@senat.fr
+    first_name: Christian
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Simon
+    organes: []
+    ref: 21696K
+  21698M:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Var
+    departement_num: '83'
+    email: c.leroy@senat.fr
+    first_name: Carine
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Leroy
+    organes: []
+    ref: 21698M
+  21700M:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Doubs
+    departement_num: '25'
+    email: a.marthey@senat.fr
+    first_name: Arnaud
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Marthey
+    organes: []
+    ref: 21700M
+  21702P:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Vaucluse
+    departement_num: '84'
+    email: d.santoni@senat.fr
+    first_name: Dominique
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Santoni
+    organes: []
+    ref: 21702P
+  21704R:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Vaucluse
+    departement_num: '84'
+    email: t.d-aigremont@senat.fr
+    first_name: Thierry
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: d'Aigremont
+    organes: []
+    ref: 21704R
+  21706T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "H\xE9rault"
+    departement_num: '34'
+    email: j.freche@senat.fr
+    first_name: Julie
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: "Fr\xEAche"
+    organes: []
+    ref: 21706T
+  21708V:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "H\xE9rault"
+    departement_num: '34'
+    email: j.francis@senat.fr
+    first_name: Joseph
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Francis
+    organes: []
+    ref: 21708V
+  21710P:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Gironde
+    departement_num: '33'
+    email: c.bost@senat.fr
+    first_name: Christine
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Bost
+    organes: []
+    ref: 21710P
+  21712R:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Gironde
+    departement_num: '33'
+    email: j.breillat@senat.fr
+    first_name: Jacques
+    group_abv: RTLI
+    group_name: "Groupe Les Ind\xE9pendants - R\xE9publique et Territoires"
+    last_name: Breillat
+    organes: []
+    ref: 21712R
+  21714T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Gironde
+    departement_num: '33'
+    email: g.amouroux@senat.fr
+    first_name: "G\xE9raldine"
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Amouroux
+    organes: []
+    ref: 21714T
+  21716V:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Alpes-Maritimes
+    departement_num: '06'
+    email: l.castillo@senat.fr
+    first_name: Laurent
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Castillo
+    organes: []
+    ref: 21716V
+  21718X:
     circonscription_code: ''
     circonscription_name: ''
     circonscription_num: ''
@@ -5190,13 +5095,119 @@ members:
     country: France
     departement_name: Alpes-Maritimes
     departement_num: '06'
-    email: s.paire@senat.fr
-    first_name: Sandra
+    email: g.frontoni@senat.fr
+    first_name: "Ga\xEBlle"
+    group_abv: UNT
+    group_name: Groupe Union Nationale pour les Territoires
+    last_name: Frontoni
+    organes: []
+    ref: 21718X
+  21720R:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Haute-Garonne
+    departement_num: '31'
+    email: t.suaud@senat.fr
+    first_name: Thierry
+    group_abv: SOC
+    group_name: "Groupe Socialiste, \xC9cologiste et R\xE9publicain"
+    last_name: Suaud
+    organes: []
+    ref: 21720R
+  21722T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: Haute-Garonne
+    departement_num: '31'
+    email: m.gasto-oustric@senat.fr
+    first_name: Magali
+    group_abv: RDSE
+    group_name: "Groupe du Rassemblement D\xE9mocratique et Social Europ\xE9en"
+    last_name: Gasto Oustric
+    organes: []
+    ref: 21722T
+  21724V:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Haute-Garonne
+    departement_num: '31'
+    email: m.pere@senat.fr
+    first_name: Marc
+    group_abv: GEST
+    group_name: "Groupe \xC9cologiste - Solidarit\xE9 et Territoires"
+    last_name: "P\xE9r\xE9"
+    organes: []
+    ref: 21724V
+  21726X:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Rh\xF4ne"
+    departement_num: '69'
+    email: s.michel@senat.fr
+    first_name: "S\xE9bastien"
     group_abv: UMP
     group_name: "Groupe Les R\xE9publicains"
-    last_name: Paire
+    last_name: Michel
     organes: []
-    ref: 21592C
+    ref: 21726X
+  21728A:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: "Rh\xF4ne"
+    departement_num: '69'
+    email: s.berard@senat.fr
+    first_name: Serge
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Berard
+    organes: []
+    ref: 21728A
+  21730T:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: M.
+    country: France
+    departement_name: Guyane
+    departement_num: '973'
+    email: r.persaud@senat.fr
+    first_name: Ryan
+    group_abv: LREM
+    group_name: "Groupe Rassemblement des d\xE9mocrates, progressistes et ind\xE9\
+      pendants"
+    last_name: Persaud
+    organes: []
+    ref: 21730T
+  21732V:
+    circonscription_code: ''
+    circonscription_name: ''
+    circonscription_num: ''
+    civ: Mme
+    country: France
+    departement_name: "Is\xE8re"
+    departement_num: '38'
+    email: a.merle@senat.fr
+    first_name: Annick
+    group_abv: UMP
+    group_name: "Groupe Les R\xE9publicains"
+    last_name: Merle
+    organes: []
+    ref: 21732V
   86034E:
     circonscription_code: ''
     circonscription_name: ''
@@ -5212,21 +5223,6 @@ members:
     last_name: Larcher
     organes: []
     ref: 86034E
-  95041E:
-    circonscription_code: ''
-    circonscription_name: ''
-    circonscription_num: ''
-    civ: M.
-    country: France
-    departement_name: "Haute-Sa\xF4ne"
-    departement_num: '70'
-    email: a.joyandet@senat.fr
-    first_name: Alain
-    group_abv: UMP
-    group_name: "Groupe Les R\xE9publicains"
-    last_name: Joyandet
-    organes: []
-    ref: 95041E
   99004R:
     circonscription_code: ''
     circonscription_name: ''
@@ -5244,4 +5240,4 @@ members:
     ref: 99004R
 metadata:
   count: 348
-  last_updated: '2026-07-01T04:40:33.214814'
+  last_updated: '2026-12-01T15:32:50.422820'

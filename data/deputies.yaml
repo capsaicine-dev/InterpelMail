@@ -35,24 +35,6 @@ members:
       abv: CION-SOC
       name: Commission des affaires sociales
     ref: PA1567
-  PA1592:
-    circonscription_code: '6403'
-    circonscription_name: "3\xE8me circonscription des Pyr\xE9n\xE9es-Atlantiques"
-    circonscription_num: '03'
-    civ: M.
-    country: France
-    departement_name: "Pyr\xE9n\xE9es-Atlantiques"
-    departement_num: '64'
-    email: David.Habib@assemblee-nationale.fr
-    first_name: David
-    group_abv: LIOT
-    group_name: "Libert\xE9s, Ind\xE9pendants, Outre-mer et Territoires"
-    last_name: Habib
-    organes:
-    - abg: "D\xE9fense"
-      abv: CION_DEF
-      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
-    ref: PA1592
   PA1630:
     circonscription_code: '9408'
     circonscription_name: "8\xE8me circonscription du Val-de-Marne"
@@ -400,24 +382,6 @@ members:
       abv: CION-DVP
       name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA330909
-  PA331582:
-    circonscription_code: '2804'
-    circonscription_name: "4\xE8me circonscription de l'Eure-et-Loir"
-    circonscription_num: '04'
-    civ: M.
-    country: France
-    departement_name: Eure-et-Loir
-    departement_num: '28'
-    email: Philippe.Vigier@assemblee-nationale.fr
-    first_name: Philippe
-    group_abv: Dem
-    group_name: "Les D\xE9mocrates"
-    last_name: Vigier
-    organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
-    ref: PA331582
   PA331973:
     circonscription_code: '3305'
     circonscription_name: "5\xE8me circonscription de la Gironde"
@@ -761,10 +725,10 @@ members:
     group_name: "Gauche D\xE9mocrate et R\xE9publicaine"
     last_name: Sansu
     organes:
-    - abg: Finances
-      abv: CION_FIN
-      name: "Commission des finances, de l'\xE9conomie g\xE9n\xE9rale et du contr\xF4\
-        le budg\xE9taire"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA605745
   PA605782:
     circonscription_code: 2A01
@@ -853,9 +817,10 @@ members:
     group_name: "Droite R\xE9publicaine"
     last_name: Vigier
     organes:
-    - abg: "Affaires \xE9conomiques"
-      abv: CION-ECO
-      name: "Commission des affaires \xE9conomiques"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA607090
   PA607193:
     circonscription_code: '4410'
@@ -963,10 +928,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Capdevielle
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "D\xE9veloppement durable"
+      abv: CION-DVP
+      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA608264
   PA608416:
     circonscription_code: '6707'
@@ -1056,9 +1020,10 @@ members:
     group_name: La France insoumise - Nouveau Front Populaire
     last_name: Nilor
     organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
+    - abg: Finances
+      abv: CION_FIN
+      name: "Commission des finances, de l'\xE9conomie g\xE9n\xE9rale et du contr\xF4\
+        le budg\xE9taire"
     ref: PA610654
   PA610968:
     circonscription_code: '7505'
@@ -1147,9 +1112,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Aviragnet
     organes:
-    - abg: "Affaires \xE9conomiques"
-      abv: CION-ECO
-      name: "Commission des affaires \xE9conomiques"
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
     ref: PA642764
   PA642847:
     circonscription_code: '5404'
@@ -1169,6 +1134,24 @@ members:
       abv: CION-SOC
       name: Commission des affaires sociales
     ref: PA642847
+  PA642905:
+    circonscription_code: '6403'
+    circonscription_name: "3\xE8me circonscription des Pyr\xE9n\xE9es-Atlantiques"
+    circonscription_num: '03'
+    civ: M.
+    country: France
+    departement_name: "Pyr\xE9n\xE9es-Atlantiques"
+    departement_num: '64'
+    email: david.duizidou@assemblee-nationale.fr
+    first_name: David
+    group_abv: LIOT
+    group_name: "Libert\xE9s, Ind\xE9pendants, Outre-mer et Territoires"
+    last_name: Duizidou-Agest
+    organes:
+    - abg: "D\xE9fense"
+      abv: CION_DEF
+      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
+    ref: PA642905
   PA642935:
     circonscription_code: '6805'
     circonscription_name: "5\xE8me circonscription du Haut-Rhin"
@@ -1183,9 +1166,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Becht
     organes:
-    - abg: "D\xE9veloppement durable"
-      abv: CION-DVP
-      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
+    - abg: "Affaires \xE9trang\xE8res"
+      abv: CION_AFETR
+      name: "Commission des affaires \xE9trang\xE8res"
     ref: PA642935
   PA642988:
     circonscription_code: '8403'
@@ -1529,9 +1512,10 @@ members:
     group_name: "Les D\xE9mocrates"
     last_name: Blanchet
     organes:
-    - abg: "D\xE9fense"
-      abv: CION_DEF
-      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA719024
   PA719032:
     circonscription_code: '1405'
@@ -1674,10 +1658,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Kasbarian
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "Affaires \xE9conomiques"
+      abv: CION-ECO
+      name: "Commission des affaires \xE9conomiques"
     ref: PA719372
   PA719388:
     circonscription_code: '2901'
@@ -1711,9 +1694,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Le Gac
     organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
+    - abg: "D\xE9fense"
+      abv: CION_DEF
+      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
     ref: PA719404
   PA719412:
     circonscription_code: '2904'
@@ -2638,9 +2621,10 @@ members:
     group_name: La France insoumise - Nouveau Front Populaire
     last_name: "Tach\xE9"
     organes:
-    - abg: "Affaires \xE9trang\xE8res"
-      abv: CION_AFETR
-      name: "Commission des affaires \xE9trang\xE8res"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA720952
   PA720960:
     circonscription_code: '97101'
@@ -2971,9 +2955,10 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Riotton
     organes:
-    - abg: "D\xE9veloppement durable"
-      abv: CION-DVP
-      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA721426
   PA721458:
     circonscription_code: '7406'
@@ -3007,9 +2992,9 @@ members:
     group_name: "Libert\xE9s, Ind\xE9pendants, Outre-mer et Territoires"
     last_name: Viry
     organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
+    - abg: "D\xE9veloppement durable"
+      abv: CION-DVP
+      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA721474
   PA721486:
     circonscription_code: '8803'
@@ -3135,10 +3120,9 @@ members:
     group_name: "Droite R\xE9publicaine"
     last_name: Boucard
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "Affaires \xE9conomiques"
+      abv: CION-ECO
+      name: "Commission des affaires \xE9conomiques"
     ref: PA721816
   PA721844:
     circonscription_code: '7803'
@@ -3190,10 +3174,10 @@ members:
     group_name: "Gauche D\xE9mocrate et R\xE9publicaine"
     last_name: Faucillon
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: Finances
+      abv: CION_FIN
+      name: "Commission des finances, de l'\xE9conomie g\xE9n\xE9rale et du contr\xF4\
+        le budg\xE9taire"
     ref: PA721896
   PA721908:
     circonscription_code: '7805'
@@ -3284,10 +3268,9 @@ members:
     group_name: "Les D\xE9mocrates"
     last_name: Latombe
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "D\xE9fense"
+      abv: CION_DEF
+      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
     ref: PA721984
   PA722000:
     circonscription_code: '8503'
@@ -3612,9 +3595,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Seo
     organes:
-    - abg: "D\xE9fense"
-      abv: CION_DEF
-      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
     ref: PA757225
   PA759832:
     circonscription_code: '6202'
@@ -4525,6 +4508,24 @@ members:
       abv: CION-DVP
       name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA793632
+  PA793644:
+    circonscription_code: '2804'
+    circonscription_name: "4\xE8me circonscription de l'Eure-et-Loir"
+    circonscription_num: '04'
+    civ: M.
+    country: France
+    departement_name: Eure-et-Loir
+    departement_num: '28'
+    email: laurent.leclercq@assemblee-nationale.fr
+    first_name: Laurent
+    group_abv: NI
+    group_name: Non inscrit
+    last_name: Leclercq
+    organes:
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
+    ref: PA793644
   PA793656:
     circonscription_code: '2602'
     circonscription_name: "2\xE8me circonscription de la Dr\xF4me"
@@ -4867,9 +4868,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Bernadeau
     organes:
-    - abg: "Affaires \xE9trang\xE8res"
-      abv: CION_AFETR
-      name: "Commission des affaires \xE9trang\xE8res"
+    - abg: "D\xE9veloppement durable"
+      abv: CION-DVP
+      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA793924
   PA793944:
     circonscription_code: '3301'
@@ -5177,9 +5178,10 @@ members:
     group_name: "\xC9cologiste et Social"
     last_name: Laernoes
     organes:
-    - abg: "Affaires \xE9conomiques"
-      abv: CION-ECO
-      name: "Commission des affaires \xE9conomiques"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA794146
   PA794154:
     circonscription_code: '4406'
@@ -5944,9 +5946,10 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Buffet
     organes:
-    - abg: "Affaires \xE9conomiques"
-      abv: CION-ECO
-      name: "Commission des affaires \xE9conomiques"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA794798
   PA794802:
     circonscription_code: '6705'
@@ -6255,10 +6258,9 @@ members:
     group_name: "Ensemble pour la R\xE9publique"
     last_name: Yadan
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "D\xE9veloppement durable"
+      abv: CION-DVP
+      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA795046
   PA795076:
     circonscription_code: '7509'
@@ -6381,8 +6383,8 @@ members:
     departement_num: '93'
     email: fatiha.kelouahachi@assemblee-nationale.fr
     first_name: Fatiha
-    group_abv: SOC
-    group_name: "Socialistes et apparent\xE9s"
+    group_abv: EcoS
+    group_name: "\xC9cologiste et Social"
     last_name: Keloua Hachi
     organes:
     - abg: "Affaires culturelles et \xE9ducation"
@@ -6750,10 +6752,9 @@ members:
     group_name: La France insoumise - Nouveau Front Populaire
     last_name: Maudet
     organes:
-    - abg: Finances
-      abv: CION_FIN
-      name: "Commission des finances, de l'\xE9conomie g\xE9n\xE9rale et du contr\xF4\
-        le budg\xE9taire"
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
     ref: PA795422
   PA795430:
     circonscription_code: '8702'
@@ -6769,9 +6770,10 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Delautrette
     organes:
-    - abg: "D\xE9veloppement durable"
-      abv: CION-DVP
-      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
+    - abg: Lois
+      abv: CION_LOIS
+      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
+        \ g\xE9n\xE9rale de la R\xE9publique"
     ref: PA795430
   PA795454:
     circonscription_code: 09909
@@ -6971,10 +6973,9 @@ members:
     group_name: "\xC9cologiste et Social"
     last_name: Lucas-Lundy
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "Affaires \xE9conomiques"
+      abv: CION-ECO
+      name: "Commission des affaires \xE9conomiques"
     ref: PA795636
   PA795644:
     circonscription_code: '9102'
@@ -7507,24 +7508,24 @@ members:
       abv: CION-DVP
       name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
     ref: PA796026
-  PA796042:
+  PA796046:
     circonscription_code: '8307'
     circonscription_name: "7\xE8me circonscription du Var"
     circonscription_num: '07'
-    civ: M.
+    civ: Mme
     country: France
     departement_name: Var
     departement_num: '83'
-    email: frederic.boccaletti@assemblee-nationale.fr
-    first_name: "Fr\xE9d\xE9ric"
+    email: isabelle.delyon@assemblee-nationale.fr
+    first_name: Isabelle
     group_abv: RN
     group_name: Rassemblement National
-    last_name: Boccaletti
+    last_name: Delyon
     organes:
     - abg: "D\xE9fense"
       abv: CION_DEF
       name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
-    ref: PA796042
+    ref: PA796046
   PA796050:
     circonscription_code: '8308'
     circonscription_name: "8\xE8me circonscription du Var"
@@ -8583,9 +8584,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Simion
     organes:
-    - abg: "D\xE9fense"
-      abv: CION_DEF
-      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
     ref: PA841091
   PA841107:
     circonscription_code: '3110'
@@ -8784,9 +8785,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Saint-Pasteur
     organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
+    - abg: "D\xE9fense"
+      abv: CION_DEF
+      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
     ref: PA841243
   PA841251:
     circonscription_code: '3312'
@@ -8821,9 +8822,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Courbon
     organes:
-    - abg: Affaires sociales
-      abv: CION-SOC
-      name: Commission des affaires sociales
+    - abg: "Affaires \xE9conomiques"
+      abv: CION-ECO
+      name: "Commission des affaires \xE9conomiques"
     ref: PA841295
   PA841315:
     circonscription_code: '4401'
@@ -8912,9 +8913,9 @@ members:
     group_name: "Libert\xE9s, Ind\xE9pendants, Outre-mer et Territoires"
     last_name: "de P\xE9lichy"
     organes:
-    - abg: "D\xE9veloppement durable"
-      abv: CION-DVP
-      name: "Commission du d\xE9veloppement durable et de l'am\xE9nagement du territoire"
+    - abg: Affaires sociales
+      abv: CION-SOC
+      name: Commission des affaires sociales
     ref: PA841359
   PA841367:
     circonscription_code: '4602'
@@ -9460,9 +9461,9 @@ members:
     group_name: "Socialistes et apparent\xE9s"
     last_name: Sother
     organes:
-    - abg: "D\xE9fense"
-      abv: CION_DEF
-      name: "Commission de la d\xE9fense nationale et des forces arm\xE9es"
+    - abg: "Affaires culturelles et \xE9ducation"
+      abv: CION-CEDU
+      name: "Commission des affaires culturelles et de l'\xE9ducation"
     ref: PA841681
   PA841701:
     circonscription_code: '7503'
@@ -10224,10 +10225,9 @@ members:
     group_name: La France insoumise - Nouveau Front Populaire
     last_name: Cathala
     organes:
-    - abg: Lois
-      abv: CION_LOIS
-      name: "Commission des lois constitutionnelles, de la l\xE9gislation et de l'administration\
-        \ g\xE9n\xE9rale de la R\xE9publique"
+    - abg: "Affaires \xE9trang\xE8res"
+      abv: CION_AFETR
+      name: "Commission des affaires \xE9trang\xE8res"
     ref: PA842187
   PA842195:
     circonscription_code: '9507'
@@ -10488,4 +10488,4 @@ members:
     ref: PA942
 metadata:
   count: 574
-  last_updated: '2026-11-01T05:36:47.658862'
+  last_updated: '2026-12-01T15:32:34.050768'
